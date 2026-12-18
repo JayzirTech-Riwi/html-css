@@ -38,7 +38,7 @@ Plaintext
 └── styles.scss             # SASS source file with variables and mixins
 
 ## ⚙️ Installation and Usage
-1. Clone this repository: git clone https://github.com/JayzirTech/your-repo-name.git
+1. Clone this repository: git clone https://github.com/JayzirTech-Riwi/html-css.git
 2. Make sure you have a SASS compiler installed (such as the Live Sass Compiler extension in VS Code).
 
 3. Open the index.html file in your preferred browser.
